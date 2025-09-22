@@ -1,0 +1,647 @@
+/* 🌸 إعدادات أساسية لتوحيد التنسيق عبر المتصفحات */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 🌿 إعداد الخط والخلفية العامة */
+body {
+  font-family: 'Cairo', sans-serif;
+  background-color: #ffca2c;
+  color: #3a2c2c;
+  line-height: 1.6;
+  padding-top: 80px; /* أو حسب ارتفاع الهيدر */
+
+}
+/* ✨ إعدادات للعناوين */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: bold;
+  color: #d88ca4;
+  margin-bottom: 1rem;
+}
+
+/* 🌷 روابط أنيقة */
+a {
+  text-decoration: none;
+  color: #b85c84;
+  transition: color 0.3s ease;
+}
+.nav-border:focus {
+  border: 2px solid #0d6efd;
+  border-radius: 6px;
+  background-color: rgba(150, 196, 209, 0.1);
+  font-weight: bold;
+  color:#fff8f4;
+  outline: none;
+}
+
+.brand-title {
+  font-family: "Dancing Script", cursive;
+  letter-spacing: 1px;
+  color: #ffffff;
+  font-size: 1.8rem;
+}
+
+.btnho:hover{
+  background-color:#0d6efd;
+  color: aliceblue;
+}
+.carousel-item img {
+  height: 500px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.carousel-caption h2 {
+  font-size: 2.5rem;
+}
+
+.carousel-caption p {
+  font-size: 1.1rem;
+}
+.carousel-indicators [data-bs-target] {
+  width: 40px;
+  height: 4px;
+  margin: 6px;
+  background-color: #70cddf;
+  opacity: 0.5;
+  transition: opacity 0.3s ease;
+  border-radius: 2px;
+}
+
+.carousel-indicators .active {
+  opacity: 1;
+  background-color: #327ef0;
+}
+
+.modal-dialog {
+  margin-top: 100px; /* يبعد النموذج عن الهيدر */
+  z-index: 1055; /* أعلى من الهيدر */
+}
+.social-icons {
+  gap: 12px;
+  padding-right: 10px;
+}
+
+.icon-box {
+  background-color: rgba(16, 130, 223, 0.4); 
+  color: #ffffff;
+  font-size: 1.5rem;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  transition: opacity 0.3s ease;
+  text-decoration: none;
+}
+
+.icon-box:hover {
+  opacity: 0.6;
+}
+.btn-call {
+  transition: all 0.3s ease;
+  border-radius: 8px;
+  border: 1px solid rgb(85, 188, 232);
+  color: #fff8f4;
+}
+
+.btn-call:hover {
+  background-color: #ffca2c; /* لون أفتح عند الهوفر */
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.4); /* ظل ناعم */
+  transform: scale(1.05); /* تكبير بسيط */
+  color: #000;
+  border: 1px solid rgb(85, 188, 232);
+}
+
+
+.full-width-section {
+  background: linear-gradient(to right, #0d6efd, #70cddf);
+  color: white;
+  text-shadow: 0 0 4px rgba(0, 0, 0, 0.3);
+}
+
+.btn-calll {
+  transition: all 0.3s ease;
+  border-radius: 8px;
+  margin-top: -20px;
+  border: 1px solid white;
+}
+
+.btn-calll:hover {
+  background-color: #ffca2c;
+  color: white;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.4);
+  transform: scale(1.05);
+}
+
+.outer-div {
+  background-color:  #ffca2c; /* لون غامق */
+  padding: 20px 0px 0px 0px;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.inner-div {
+  background-color: #ffca2c; /* لون أفتح */
+  padding: 10px 0px;
+  border: 1px solid white;
+}
+
+.inner-text {
+  background: linear-gradient(to left, #0d6efd, #1b3f8b); /* تدرج أزرق أنيق */
+  color: #ffca2c;
+  text-align: center;
+  text-transform: capitalize;
+  font-size: 1.9rem;
+  line-height: 1.8;
+  letter-spacing: 2px;
+  word-spacing: 1px;
+  padding:30px 0px;
+  font-family: "Dancing Script", cursive;
+
+}
+.accordion-button {
+  font-size: 1rem;
+}
+
+@media (max-width: 576px) {
+  .accordion-button {
+    font-size: 0.9rem;
+    padding: 0.75rem 1rem;
+  }
+
+  .accordion-body {
+    font-size: 0.85rem;
+  }
+}
+#collapseOne .accordion-body {
+  background-color: #e3f2fd; /* Fresh Produce */
+}
+
+#collapseTwo .accordion-body {
+  background-color: #fff3cd; /* Dairy & Eggs */
+}
+
+#collapseThree .accordion-body {
+  background-color: #fce4ec; /* Snacks & Beverages */
+}
+
+#collapseFour .accordion-body {
+  background-color: #f3e5f5; /* Bakery */
+}
+
+#collapseFive .accordion-body {
+  background-color: #ede7f6; /* Household Essentials */
+}
+
+.accordion-item {
+  border-radius: 12px;
+  overflow: hidden; /* يمنع بروز المحتوى خارج الزوايا */
+  margin-bottom: 1px; /* مسافة بين العناصر */
+  border: 1px solid #ddd; /* حدود خفيفة */
+ 
+}
+
+.accordion-button {
+  border-radius: 0;
+}
+
+.accordion-body {
+  border-top: 1px solid #ccc;
+  background-color: #fff;
+}
+.accordion{
+ margin-top: -20px;
+}
+
+
+.copy-btn {
+  cursor: pointer;
+}
+
+.copied-wrapper .copied-btn {
+  display: none;
+  cursor: default;
+}
+
+/* إظهار زر "Copied!!" عند الضغط */
+#popupToggle-en:checked ~ .d-flex .copied-wrapper .copied-btn,
+#popupToggle-fr:checked ~ .d-flex .copied-wrapper .copied-btn,
+#popupToggle-de:checked ~ .d-flex .copied-wrapper .copied-btn {
+  display: inline-block;
+}
+
+/* الرسائل المنبثقة */
+.popup-message-en,
+.popup-message-fr,
+.popup-message-de {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: rgba(0,0,0,0.4);
+  display: none;
+  justify-content: center;
+  z-index: 10000;
+  padding-top: 20px;
+}
+
+.popup-box {
+  background-color: #fff;
+  padding: 20px 30px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+  max-width: 90%;
+  position: relative;
+}
+
+/* زر الإغلاق */
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 24px;
+  color: #333;
+  cursor: pointer;
+}
+
+/* إظهار الرسالة عند الضغط */
+#popupToggle-en:checked ~ .popup-message-en,
+#popupToggle-fr:checked ~ .popup-message-fr,
+#popupToggle-de:checked ~ .popup-message-de {
+  display: flex;
+}
+
+
+
+.box-body {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+
+
+.title-box {
+  background-color: #ffc107; 
+  padding: 10px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  margin-bottom: 20px;
+
+}
+
+
+.title-box h3 {
+  margin: 0;
+  font-weight: bold;
+  font-size: 1.8rem;
+  color: #000;
+  text-transform: uppercase;
+
+}
+
+.full-width-title {
+  position: relative;
+  left: 0;
+  width: 100%;
+  background: linear-gradient(to left, #0d6efd, #1b3f8b); /* تدرج أزرق أنيق */;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  margin-bottom: -60px;
+  margin-top: -25px;
+  box-sizing: border-box;
+}
+
+.full-width-title h3 {
+  margin: 0;
+  font-weight: bold;
+  font-size: 1.8rem;
+  color: white;
+  text-transform: uppercase;
+}
+
+
+.full-screen-image {
+  height: 90vh; /* يجعل الصورة أطول من الشاشة لتظهر تدريجيًا */
+  background-image: url('../images/bak.png'); /* غيّري لمسار الصورة */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed; /* يجعل الصورة ثابتة أثناء التمرير */
+}
+.neww{
+  position: relative;
+  left: 0;
+  width: 100%;
+  background: linear-gradient(to left, #0d6efd, #1b3f8b); /* تدرج أزرق أنيق */;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  margin-bottom: 50px;
+  margin-top: 50px;
+  box-sizing: border-bo
+}
+
+.food-card {
+  
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+
+}
+
+.food-card {
+  border: none;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.9);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 5px;
+  width: 320px;
+}
+.food-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2); /* ظل أقوى عند الهوفر */
+}
+
+.card-img-container {
+  padding-left: 12px;
+  padding-right: 12px;
+}
+
+.card-img-top {
+  height: 260px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.card-body {
+  padding: 19px;
+}
+
+.card-title {
+  color: #0b5fdf;
+  text-align: left;
+  font-weight: bold;
+  font-family: cursive;
+}
+
+.btn-warning {
+  font-size: 0.85rem;
+  padding: 6px 18px;
+  font-weight: bold;
+  border-radius: 6px;
+}
+
+
+/* عناصر الهوفر */
+.hover-overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(130, 169, 241, 0.2); /* لون أصفر فاتح */
+  z-index: 1;
+  transition: transform 0.9s ease;
+  pointer-events: none;
+}
+
+/* من أعلى اليسار */
+.top-left {
+  top: 0;
+  left: 0;
+  transform: translate(-100%, -100%);
+}
+
+/* من أسفل اليمين */
+.bottom-right {
+  bottom: 0;
+  right: 0;
+  transform: translate(100%, 100%);
+}
+
+/* عند الهوفر، يتلاقون في المنتصف */
+.food-card:hover .top-left,
+.food-card:hover .bottom-right {
+  transform: translate(0, 0);
+}
+
+
+.romm {
+  height: 90vh; /* يجعل الصورة أطول من الشاشة لتظهر تدريجيًا */
+  background-image: url('../images/sa.png'); /* غيّري لمسار الصورة */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed; /* يجعل الصورة ثابتة أثناء التمرير */
+}
+
+
+
+.profile-card {
+  height: 350px;
+  width: 280px;
+  border: none;
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+  background-color: #0d1b2a; /* أزرق داكن */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease;
+}
+
+.profile-card:hover {
+  transform: scale(0.93);
+}
+
+.card-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  opacity: 0.2;
+  z-index: 1;
+}
+
+.card-header,
+.card-body {
+  position: relative;
+  z-index: 2;
+}
+
+.oval-img {
+  width: 90px;
+  height: 130px;
+  /* object-fit: cover; */
+  object-fit: contain;
+  border-radius: 50% / 35%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.gradient-text {
+  background: linear-gradient(to right, #0d6efd, #d72424); 
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  padding-top: 30px;
+  padding-bottom: 30px;
+
+}
+
+.image-angled {
+  height: 100%;
+  width: 100%;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 25% 100%);
+  overflow: hidden;
+ 
+}
+
+.image-angledleft {
+  height: 100%;
+  width: 100%;
+  /* clip-path: polygon(0 0, 100% 0, 100% 100%, 25% 100%); */
+  /* clip-path: polygon(0 0, 85% 0, 65% 100%, 0 100%); */
+  /* clip-path: polygon(0 0, 87% 0, 69% 100%, 0 100%); */
+  /* clip-path: polygon(0 0, 89% 0, 73% 100%, 0 100%); */
+  clip-path: polygon(0 0, 100% 0, 74% 100%, 0 100%);
+  overflow: hidden;
+ 
+}
+
+.image-angled img {
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+  transition: transform 0.4s ease; /* حركة ناعمة */
+}
+
+.image-angled img:hover {
+  transform: scale(1.05); /* تكبير بسيط عند الهوفر */
+}
+
+/* تحسين استجابة الصورة في الشاشات الصغيرة */
+@media (max-width: 768px) {
+  .image-angled {
+    clip-path: none;
+    border-radius: 0;
+  }
+
+  .custom-img {
+    max-width: 100%;
+  }
+}
+
+
+/* خلفية العود */
+.progress-bar-wrapper {
+  width: 100%;
+  height: 4px; /* حجم صغير */
+  background-color: #fff; /* خلفية بيضاء */
+  border-radius: 2px;
+  overflow: hidden;
+  position: relative;
+}
+
+/* الجزء المتقدم */
+.progress-bar-fill {
+  height: 100%;
+  width: 0%;
+  background-color: #ffc107; /* أصفر */
+  animation: fillBar 3s ease-in-out forwards;
+}
+
+/* أنيميشن التقدم */
+@keyframes fillBar {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 20%;
+  }
+}
+
+
+
+
+/* خلفية العود */
+.progress-bar-wrapper {
+  width: 12%;
+  height: 4px;
+  background-color: #e0e0e0; /* رمادي فاتح */
+  border-radius: 3px;
+  overflow: hidden;
+  position: relative;
+  margin-top: -20px;
+  margin-bottom: 20px;
+}
+
+/* الجزء المتقدم */
+.progress-bar-fill {
+  height: 100%;
+  width: 0%;
+  background-color: #ffc107; /* أصفر */
+  animation: fillBar 2.5s ease-in-out forwards;
+}
+
+/* أنيميشن التقدم */
+@keyframes fillBar {
+  from {
+    width: 30%;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+.card-so{
+  border: 1px solid rgb(60, 65, 211);
+  margin-top: 60px;
+  background-color: #ffffff;
+  width: 230px;
+
+}
+
+.icon-3d img {
+  transform: rotateY(15deg) rotateX(5deg); /* ميل بسيط */
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2); /* ظل ناعم */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 50%;
+}
+
+.icon-3d img:hover {
+  transform: rotateY(0deg) rotateX(0deg) scale(1.05); /* يرجع طبيعي مع تكبير خفيف */
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.3); /* ظل أقوى عند الهوفر */
+}
+
+
+
+
+
+footer {
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 15px;
+}
+
+footer h5 {
+  color: #ffc107; /* لون ذهبي للعناوين */
+}
+
+footer ul li {
+  margin-bottom: 6px;
+}
